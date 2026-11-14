@@ -22,7 +22,7 @@ Airport passenger volume affects staffing, concessions, security operations, and
 ## Quick start
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/lenawang1299-tech/lax-passenger-traffic-forecasting.git
 cd lax-passenger-traffic-forecasting
 python3 -m venv .venv
 source .venv/bin/activate
