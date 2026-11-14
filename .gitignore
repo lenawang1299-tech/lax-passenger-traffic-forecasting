@@ -1,0 +1,26 @@
+.venv/
+.idea/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.DS_Store
+outputs/
+
+# Original course exercises and draft implementations retained locally.
+Week*.py
+07_Pythonic_Part2.py
+09_Numpy_Matplotlib.py
+Final_Project*.py
+final_*.py
+class.py
+public_private_protector.py
+section9.py
+side_effect.py
+test.py
+name_of_image.png
+
+# Generated figures not selected for the portfolio README.
+terminal_*.png
+!terminal_T1_real_monthly.png
+!terminal_T1_forecast.png
+!terminal_T1_confusion_matrix.png
