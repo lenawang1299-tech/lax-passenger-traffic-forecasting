@@ -2,7 +2,7 @@
 
 A reproducible Python analysis of monthly passenger traffic across Los Angeles International Airport terminals. The project turns 39,000+ public records into terminal-level time series, evaluates a seasonal trend model with a chronological holdout, and exports short-term planning estimates.
 
-![Historical traffic and forecast for Terminal 1](terminal_T1_forecast.png)
+![Historical traffic and forecast for Terminal 1](figures/terminal_T1_forecast.png)
 
 ## Why this project matters
 
@@ -42,7 +42,8 @@ python src/lax_traffic_analysis.py --list-terminals
 ```text
 ├── src/lax_traffic_analysis.py  # data pipeline, model, CLI, and charting
 ├── tests/test_analysis.py       # automated validation
-├── lax_passenger_traffic.db     # project snapshot of the public dataset
+├── data/lax_passenger_traffic.db  # project snapshot of the public dataset
+├── figures/                     # charts shown in this README
 ├── requirements.txt             # runtime dependencies
 └── README.md
 ```
