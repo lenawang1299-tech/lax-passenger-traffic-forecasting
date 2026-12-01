@@ -19,7 +19,7 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_DATABASE = PROJECT_ROOT / "lax_passenger_traffic.db"
+DEFAULT_DATABASE = PROJECT_ROOT / "data" / "lax_passenger_traffic.db"
 
 
 def load_traffic(database: Path = DEFAULT_DATABASE) -> pd.DataFrame:

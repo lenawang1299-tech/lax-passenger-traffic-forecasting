@@ -21,6 +21,6 @@ name_of_image.png
 
 # Generated figures not selected for the portfolio README.
 terminal_*.png
-!terminal_T1_real_monthly.png
-!terminal_T1_forecast.png
-!terminal_T1_confusion_matrix.png
+!figures/terminal_T1_real_monthly.png
+!figures/terminal_T1_forecast.png
+!figures/terminal_T1_confusion_matrix.png
