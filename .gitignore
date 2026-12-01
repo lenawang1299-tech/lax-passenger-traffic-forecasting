@@ -24,3 +24,4 @@ terminal_*.png
 !figures/terminal_T1_real_monthly.png
 !figures/terminal_T1_forecast.png
 !figures/terminal_T1_confusion_matrix.png
+!figures/terminal_T1_holdout_comparison.png
